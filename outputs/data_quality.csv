@@ -1,0 +1,35 @@
+check,item,value
+rows,dataset,3150
+columns,dataset,14
+target,Churn,Churn
+churn_count,Churn,495
+churn_rate,Churn,0.15714285714285714
+duplicate_rows,dataset,300
+excluded_identifier,none,excluded
+excluded_leakage_risk,"Status, Customer Value",excluded
+note,duplicate handling,Duplicates are reported but retained: identical observed profiles may belong to distinct customers and no customer ID is supplied.
+missing_values,Call Failure,0
+missing_values,Complains,0
+missing_values,Subscription Length,0
+missing_values,Charge Amount,0
+missing_values,Seconds of Use,0
+missing_values,Frequency of use,0
+missing_values,Frequency of SMS,0
+missing_values,Distinct Called Numbers,0
+missing_values,Age Group,0
+missing_values,Tariff Plan,0
+missing_values,Status,0
+missing_values,Age,0
+missing_values,Customer Value,0
+missing_values,Churn,0
+feature,Call Failure,included
+feature,Complains,included
+feature,Subscription Length,included
+feature,Charge Amount,included
+feature,Seconds of Use,included
+feature,Frequency of use,included
+feature,Frequency of SMS,included
+feature,Distinct Called Numbers,included
+feature,Age Group,included
+feature,Tariff Plan,included
+feature,Age,included
